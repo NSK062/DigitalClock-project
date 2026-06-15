@@ -1,0 +1,76 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#11264d;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family:monospace;
+}
+
+.clock-card{
+
+    width:500px;
+    padding:40px;
+
+    background:#1d3d70;
+
+    border-radius:15px;
+
+    text-align:center;
+
+    box-shadow:
+    0 10px 20px rgba(0,0,0,.4);
+}
+
+#clock{
+
+    color:#00e5ff;
+
+    font-size:60px;
+
+    text-shadow:
+    0 0 10px #00e5ff;
+
+    margin-bottom:15px;
+}
+
+#date{
+    color:#9eb3d9;
+    margin-bottom:25px;
+}
+
+.buttons{
+    margin:10px;
+}
+
+button{
+
+    background:#2b4d82;
+
+    color:white;
+
+    border:none;
+
+    padding:10px 15px;
+
+    margin:5px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+}
+
+button:hover{
+
+    background:#051f48;
+}
+.footer{
+    margin-top:20px;
+    color:#8aa0c7;
+}
